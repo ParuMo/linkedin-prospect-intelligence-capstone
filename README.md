@@ -23,7 +23,7 @@ Our Fanshawe College Data Analytics capstone team (Riipen project) consolidated 
 - **Power BI, Power Query, DAX:** modelling and interactive dashboard → [`dashboard/`](dashboard/)
 - **Funnel & engagement analysis, sentiment and keyword analysis (descriptive analytics)** → [`reports/findings_recommendations.md`](reports/findings_recommendations.md)
 - **Data storytelling:** translating findings into actions for a business audience → [`reports/`](reports/)
-- **Data ethics & privacy (PIPEDA/CASL awareness, anonymization):** → [`docs/privacy_note.md`](docs/privacy_note.md)
+- **Data ethics & privacy (PIPEDA/CASL awareness, anonymization):** → [`docs/privacy_note.md`](doc/privacy_note.md)
 
 ## Project Highlights
 - Consolidated ~2,000 invited prospects into one funnel view, from **invitation sent → connected → messaged → replied → meeting → proposal → deal won**
