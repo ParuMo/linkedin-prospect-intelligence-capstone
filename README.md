@@ -51,4 +51,4 @@ data/
 ```
 
 ## Privacy / Client Note
-The original data (LinkedIn exports containing names, profile URLs, emails and message text) is confidential and is **not** in this repository. The sample file was generated synthetically to mimic the *structure and funnel shape* of the real data. The dashboard screenshot shows only aggregate metrics. See [`docs/privacy_note.md`](docs/privacy_note.md).
+The original data (LinkedIn exports containing names, profile URLs, emails and message text) is confidential and is **not** in this repository. The sample file was generated synthetically to mimic the *structure and funnel shape* of the real data. The dashboard screenshot shows only aggregate metrics. See [`docs/privacy_note.md`](doc/privacy_note.md).
