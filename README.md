@@ -21,7 +21,7 @@ Our Fanshawe College Data Analytics capstone team (Riipen project) consolidated 
 - **Data quality engineering:** 9-step audit (duplicates excluding blanks, date-logic checks, Excel-vs-definitions validation, cross-dataset consistency, outliers, data dictionary) → [`notebooks/data_quality_audit_capstone_code.ipynb`](notebooks/data_quality_audit_capstone_code.ipynb)
 - **Data quality auditing:** completeness, duplicate, format and range checks → [`docs/data_quality_approach.md`](doc/data_quality_approach.md)
 - **Power BI, Power Query, DAX:** modelling and interactive dashboard → [`dashboard/`](dashboard/)
-- **Funnel & engagement analysis, sentiment and keyword analysis (descriptive analytics)** → [`reports/findings_recommendations.md`](reports/findings_recommendations.md)
+- **Funnel & engagement analysis, sentiment and keyword analysis (descriptive analytics)** → [`reports/findings_recommendations.md`](report/finding_reccomandations.md)
 - **Data storytelling:** translating findings into actions for a business audience → [`reports/`](reports/)
 - **Data ethics & privacy (PIPEDA/CASL awareness, anonymization):** → [`docs/privacy_note.md`](doc/privacy_note.md)
 
