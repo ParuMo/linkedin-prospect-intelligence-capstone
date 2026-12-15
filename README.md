@@ -5,7 +5,7 @@
 ![Dashboard preview](dashboard/dashboard_preview.webp)
 
 ## About the Project
-A growth-stage consulting client ("the Client") runs business development through LinkedIn, but invitations, connections, messages, meetings and deal outcomes lived in separate exports. Nobody could see where prospects dropped out of the sales funnel or which outreach behaviours led to meetings and deals.
+A growth-stage consulting client Growth Partner AI runs business development through LinkedIn, but invitations, connections, messages, meetings and deal outcomes lived in separate exports. Nobody could see where prospects dropped out of the sales funnel or which outreach behaviours led to meetings and deals.
 
 Our Fanshawe College Data Analytics capstone team (Riipen project) consolidated those sources into one prospect-level dataset and built a Power BI dashboard and written recommendations to answer: *which prospects book and attend a meeting, and which outreach, timing and company signals are associated with progress at each funnel stage?*
 
