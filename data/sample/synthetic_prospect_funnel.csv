@@ -1,0 +1,804 @@
+prospect_id,invitation_sent_date,invitation_note_included,connected,connected_date,first_message_sent,first_message_word_count,prospect_replied,hours_to_first_reply,reply_sentiment,meeting_booked,meeting_attended,proposal_sent,deal_won,commercial_stage,role_group,funnel_stage_reached
+P0001,2026-06-30,False,False,,False,,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,Invitation Sent
+P0002,2026-08-02,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0003,2026-08-15,True,True,2026-08-17,True,83.0,True,195.2,Neutral,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0004,2026-07-24,True,True,2026-07-25,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Connected
+P0005,2026-08-25,True,True,2026-08-28,False,,False,,,False,False,False,False,Early commercial,Operations / Finance,Connected
+P0006,2026-09-06,True,True,2026-09-07,True,83.0,True,22.9,Neutral,False,False,False,False,Pre-commercial,Other,Prospect Replied
+P0007,2026-07-23,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Operations / Finance,Invitation Sent
+P0008,2026-06-06,False,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0009,2026-09-01,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,Invitation Sent
+P0010,2026-09-19,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0011,2026-06-28,True,True,2026-07-04,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0012,2026-07-21,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0013,2026-09-22,True,True,2026-09-24,True,37.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0014,2026-07-29,True,True,2026-08-07,True,95.0,True,12.4,Positive,False,False,False,False,Commercial / revenue generating,,Prospect Replied
+P0015,2026-09-20,True,True,2026-09-23,True,60.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0016,2026-06-27,False,True,2026-08-13,True,92.0,False,,,False,False,False,False,Unknown,,First Message Sent
+P0017,2026-05-31,False,True,2026-06-25,True,72.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0018,2026-08-10,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Invitation Sent
+P0019,2026-08-21,False,True,2026-08-27,True,60.0,False,,,False,False,False,False,Established organization,Founder / CEO,First Message Sent
+P0020,2026-07-24,True,True,2026-07-27,True,90.0,True,62.6,Neutral,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0021,2026-09-11,True,True,2026-09-15,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0022,2026-06-15,True,True,2026-06-17,True,58.0,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,First Message Sent
+P0023,2026-08-30,True,True,2026-09-01,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0024,2026-04-21,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0025,2026-08-05,True,True,2026-08-06,True,105.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0026,2026-08-22,True,True,2026-08-23,True,27.0,True,31.7,Positive,False,False,False,False,Pre-commercial,Other,Prospect Replied
+P0027,2026-07-30,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0028,2026-07-04,False,True,2026-07-16,True,74.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0029,2026-05-18,False,False,,False,,False,,,False,False,False,False,Early commercial,Operations / Finance,Invitation Sent
+P0030,2026-06-06,False,True,2026-06-11,True,61.0,True,33.6,Positive,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0031,2026-06-14,True,True,2026-06-14,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0032,2026-07-30,True,True,2026-07-31,True,74.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0033,2026-09-23,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Other,Invitation Sent
+P0034,2026-05-05,False,True,2026-05-29,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0035,2026-09-28,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0036,2026-08-06,True,True,2026-08-06,True,39.0,False,,,False,False,False,False,Early commercial,Other,First Message Sent
+P0037,2026-08-27,False,True,2026-10-01,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Connected
+P0038,2026-05-20,False,True,2026-06-08,True,63.0,False,,,False,False,False,False,Pre-commercial,Other,First Message Sent
+P0039,2026-08-24,True,True,2026-08-24,True,51.0,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,First Message Sent
+P0040,2026-03-16,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0041,2026-07-08,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0042,2026-08-25,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0043,2026-09-12,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0044,2026-09-01,True,True,2026-09-04,True,55.0,False,,,False,False,False,False,Pre-commercial,Founder / CEO,First Message Sent
+P0045,2026-09-06,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0046,2026-07-31,True,True,2026-08-02,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0047,2026-03-13,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0048,2026-09-08,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0049,2026-08-13,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0050,2026-08-02,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Invitation Sent
+P0051,2026-06-29,True,False,,False,,False,900.0,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0052,2026-05-04,False,True,2026-05-05,True,60.0,True,68.8,Neutral,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0053,2026-07-04,False,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0054,2026-06-18,False,False,,False,,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,Invitation Sent
+P0055,2026-08-04,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Invitation Sent
+P0056,2026-07-29,False,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0057,2026-09-21,True,True,2026-09-22,True,96.0,True,29.0,Negative,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0058,2026-05-08,False,True,2026-05-09,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0059,2026-09-01,True,True,2026-09-05,True,70.0,True,82.0,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0060,2026-09-21,True,True,2026-09-22,True,69.0,False,,,False,False,False,False,Pre-commercial,Founder / CEO,First Message Sent
+P0061,2026-02-19,True,True,2026-13-45,True,65.0,True,32.9,Positive,False,False,False,False,Early commercial,Other,Prospect Replied
+P0062,2026-02-23,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0063,2026-04-20,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0064,2026-06-27,True,False,,False,,False,,,False,False,False,False,Established organization,Head of Growth / Strategy,Invitation Sent
+P0065,2026-08-06,False,True,2026-08-07,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0066,2026-07-12,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0067,2026-07-30,True,True,2026-07-30,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Connected
+P0068,2026-07-09,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0069,2026-09-16,False,True,2026-09-17,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0070,2026-06-07,False,True,2026-06-14,True,20.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0071,2026-06-27,True,True,2026-06-30,True,67.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0072,2026-05-30,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0073,2026-08-02,True,True,2026-08-10,True,52.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0074,2026-09-03,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0075,2026-09-25,False,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0076,2026-08-02,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0077,2026-08-12,True,True,2026-08-16,True,121.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0078,2026-06-19,True,True,2026-06-25,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Connected
+P0079,2026-08-04,True,True,2026-08-11,True,48.0,False,,,False,False,False,False,Early commercial,Other,First Message Sent
+P0080,2026-06-10,True,True,2026-06-12,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0081,2026-08-13,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0082,2026-07-15,True,True,2026-07-20,False,,False,,,False,False,False,False,Early commercial,Other,Connected
+P0083,2026-08-21,True,True,2026-08-22,False,,False,,,False,False,False,False,Pre-commercial,Other,Connected
+P0084,2026-09-15,True,True,2026-09-18,True,68.0,False,,,False,False,False,False,Pre-commercial,Founder / CEO,First Message Sent
+P0085,2026-05-21,True,True,2026-05-22,True,107.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0086,2026-07-30,True,True,2026-07-31,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0087,2026-07-11,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0088,2026-07-28,False,True,2026-09-03,True,90.0,True,28.3,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0089,2026-08-07,True,False,,False,,False,,,False,False,False,False,Established organization,Other,Invitation Sent
+P0090,2026-08-11,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0091,2026-09-14,False,True,2026-09-16,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0092,2026-09-16,True,True,2026-09-18,True,70.0,True,28.2,Positive,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0093,2026-06-21,False,True,2026-06-26,True,20.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0094,2026-05-11,False,True,2026-05-12,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Connected
+P0095,2026-05-30,True,True,2026-06-01,True,92.0,True,70.0,Neutral,False,False,False,False,Unknown,Other,Prospect Replied
+P0096,2026-09-22,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0097,2026-05-29,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0098,2026-07-06,False,True,2026-07-08,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0099,2026-07-21,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0100,2026-06-22,False,True,2026-07-07,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0101,2026-07-31,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Invitation Sent
+P0102,2026-09-21,True,True,2026-10-01,True,48.0,True,14.4,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0103,2026-03-03,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Invitation Sent
+P0104,2026-05-29,True,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0105,2026-07-07,True,True,2026-07-08,True,82.0,False,,,False,False,False,False,Pre-commercial,Founder / CEO,First Message Sent
+P0106,2026-08-27,True,True,2026-08-28,True,62.0,True,34.2,Positive,False,False,False,False,Early commercial,Founder / CEO,Prospect Replied
+P0107,2026-05-10,True,True,2026-05-15,True,69.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0108,2026-08-15,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0109,2026-06-05,True,True,2026-06-11,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0110,2026-08-16,False,False,,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Invitation Sent
+P0111,2026-07-03,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0112,2026-05-20,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0113,2026-08-26,True,True,2026-08-29,True,65.0,True,0.4,Positive,True,True,False,False,Established organization,Operations / Finance,Attended Meeting
+P0114,2026-08-31,True,True,2026-09-01,True,105.0,True,25.7,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0115,2026-08-09,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0116,2026-09-24,True,True,2026-09-25,True,77.0,False,,,False,False,False,False,Early commercial,Founder / CEO,First Message Sent
+P0117,2026-07-05,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0118,2026-08-09,False,True,2026-08-29,True,59.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0119,2026-06-15,True,True,2026-06-17,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Connected
+P0120,2026-08-21,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0121,2026-07-30,False,True,2026-07-30,True,70.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0122,2026-08-31,True,True,2026-09-01,True,77.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0123,2026-05-22,True,True,2026-05-23,True,60.0,True,31.1,Neutral,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0124,2026-08-31,True,True,2026-09-01,True,88.0,True,4.2,Positive,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0125,2026-09-25,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0126,2026-02-28,False,True,2026-03-02,True,68.0,True,145.6,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0127,2026-08-05,False,True,2026-08-06,True,77.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0128,2026-07-18,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0129,2026-07-24,True,False,,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Invitation Sent
+P0130,2026-09-03,False,True,2026-09-19,True,76.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0131,2026-09-18,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0132,2026-08-14,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0133,2026-05-16,True,True,2026-05-23,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0134,2026-05-27,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0135,2026-06-22,False,False,,False,,False,,,False,False,False,False,Established organization,,Invitation Sent
+P0136,2026-08-19,False,False,,False,,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,Invitation Sent
+P0137,2026-07-31,False,True,2026-08-16,True,26.0,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,First Message Sent
+P0138,2026-05-11,True,False,,False,,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,Invitation Sent
+P0139,2026-05-12,True,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0140,2026-09-06,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Other,Invitation Sent
+P0141,2026-06-05,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Other,Invitation Sent
+P0142,2026-05-19,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0143,2026-06-25,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0144,2026-09-05,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0145,2026-03-25,False,True,2026-04-01,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0146,2026-09-16,True,True,2026-09-17,True,31.0,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,First Message Sent
+P0147,2026-03-15,False,True,2026-03-17,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Connected
+P0148,2026-06-13,False,False,,False,,False,,,False,False,False,False,Early commercial,Operations / Finance,Invitation Sent
+P0149,2026-06-18,False,True,2026-06-22,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Connected
+P0150,2026-09-26,True,False,,False,,False,,,False,False,False,False,Early commercial,Operations / Finance,Invitation Sent
+P0151,2026-08-14,True,True,2026-08-14,True,76.0,True,29.7,Positive,False,False,False,False,Established organization,Founder / CEO,Prospect Replied
+P0152,2026-07-22,False,True,2026-08-05,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0153,2026-08-01,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0154,2026-09-19,True,True,2026-09-21,True,62.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0155,2026-05-25,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0156,2026-08-27,False,True,2026-09-02,True,58.0,True,8.6,Negative,False,False,False,False,Commercial / revenue generating,Other,Prospect Replied
+P0157,2026-04-28,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0158,2026-01-31,False,True,2026-03-08,True,61.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0159,2026-05-21,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0160,2026-05-14,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0161,2026-08-07,False,True,2026-08-07,True,71.0,True,96.9,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0162,2026-09-24,True,True,2026-09-29,True,88.0,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,First Message Sent
+P0163,2026-07-26,False,True,2026-07-31,True,66.0,True,1.6,Negative,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0164,2026-05-27,False,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0165,2026-08-17,True,False,,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Invitation Sent
+P0166,2026-08-14,False,True,2026-09-08,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Connected
+P0167,2026-04-15,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0168,2026-03-09,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0169,2026-05-14,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Invitation Sent
+P0170,2026-07-20,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0171,2026-06-23,True,True,2026-06-24,True,55.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0172,2026-05-31,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0173,2026-06-25,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Operations / Finance,Invitation Sent
+P0174,2026-09-13,False,True,2026-09-25,False,,False,,,False,False,False,False,Established organization,Head of Growth / Strategy,Connected
+P0175,2026-06-18,False,True,2026-07-01,True,102.0,True,37.3,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0176,2026-09-18,True,True,2026-09-18,True,59.0,True,6.7,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0177,2026-09-16,True,True,2026-09-17,True,91.0,True,80.1,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0178,2026-07-22,False,True,2026-08-21,True,71.0,False,,,False,False,False,False,Commercial / revenue generating,Other,First Message Sent
+P0179,2026-07-03,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0180,2026-06-17,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0181,2026-09-05,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Invitation Sent
+P0182,2026-09-15,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0183,2026-07-15,False,True,2026-07-31,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Connected
+P0184,2026-06-28,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0185,2026-03-27,False,True,2026-03-30,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0186,2026-06-14,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0187,2026-09-09,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0188,2026-09-09,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0189,2026-09-20,True,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0190,2026-06-18,False,True,2026-06-23,False,,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,Connected
+P0191,2026-08-01,True,False,,False,,False,,,False,False,False,False,Early commercial,Operations / Finance,Invitation Sent
+P0192,2026-09-17,False,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0193,2026-08-23,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0194,2026-09-12,True,True,2026-09-13,True,53.0,False,,,False,False,False,False,Early commercial,Other,First Message Sent
+P0195,2026-08-02,True,True,2026-08-08,True,87.0,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,First Message Sent
+P0196,2026-08-31,True,True,2026-09-02,False,,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,Connected
+P0197,2026-09-12,True,True,2026-09-14,True,65.0,True,10.7,Positive,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Prospect Replied
+P0198,2026-06-01,True,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0199,2026-03-19,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,Invitation Sent
+P0200,2026-09-14,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0201,2026-06-06,True,True,2026-06-08,True,65.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0202,2026-08-10,True,False,,False,,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,Invitation Sent
+P0203,2026-07-08,False,True,2026-07-09,True,29.0,False,,,False,False,False,False,Pre-commercial,Other,First Message Sent
+P0204,2026-07-31,True,True,2026-08-01,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0205,2026-08-25,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0206,2026-06-11,False,True,2026-06-17,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0207,2026-08-09,True,True,2026-08-11,True,38.0,True,30.4,Neutral,False,False,False,False,Established organization,Operations / Finance,Prospect Replied
+P0208,2026-08-05,False,True,2026-08-13,True,87.0,True,120.7,Neutral,True,True,False,False,Unknown,Marketing / Sales Lead,Attended Meeting
+P0209,2026-04-17,True,True,2026-04-27,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0210,2026-07-03,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0211,2026-09-01,False,True,2026-09-01,True,56.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0212,2026-05-28,False,True,2026-06-15,True,72.0,True,4.6,Positive,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0213,2026-07-20,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Invitation Sent
+P0214,2026-06-26,True,True,2026-06-28,True,65.0,True,88.2,Neutral,False,False,False,False,Unknown,Other,Prospect Replied
+P0215,2026-09-12,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0216,2026-06-22,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0217,2026-09-27,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0218,2026-08-02,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0219,2026-09-14,True,True,2026-09-14,True,95.0,True,50.9,Positive,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0220,2026-04-09,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0221,2026-07-24,False,True,2026-07-27,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0222,2026-08-23,True,True,2026-08-23,False,,False,,,False,False,False,False,Unknown,,Connected
+P0223,2026-07-23,True,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0224,2026-08-23,True,True,2026-08-27,False,,False,,,False,False,False,False,Early commercial,Other,Connected
+P0225,2026-07-18,True,False,,False,,False,,,False,False,False,False,Established organization,Other,Invitation Sent
+P0226,2026-05-30,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0227,2026-06-20,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0228,2026-09-04,False,True,2026-09-05,True,98.0,True,6.8,Neutral,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0229,2026-08-09,False,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0230,2026-08-04,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0231,2026-05-30,False,True,2026-06-17,True,86.0,True,159.1,Neutral,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0232,2026-09-16,True,True,2026-09-16,True,60.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0233,2026-08-11,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,,Invitation Sent
+P0234,2026-07-28,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0235,2026-07-19,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0236,2026-04-14,False,True,2026-05-07,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Connected
+P0237,2026-08-02,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0238,2026-05-09,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0239,2026-06-23,False,True,2026-06-25,True,96.0,True,61.4,Positive,False,False,False,False,Early commercial,Operations / Finance,Prospect Replied
+P0240,2026-05-31,True,True,2026-05-31,True,69.0,False,,,False,False,False,False,Pre-commercial,Other,First Message Sent
+P0241,2026-07-07,False,True,2026-07-10,True,70.0,True,34.5,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0242,2026-04-20,True,True,2026-04-26,True,29.0,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,First Message Sent
+P0243,2026-05-02,True,True,2026-05-06,True,62.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0244,2026-07-16,True,True,2026-07-21,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0245,2026-06-22,True,True,2026-06-24,True,61.0,False,,,False,False,False,False,Early commercial,Other,First Message Sent
+P0246,2026-06-02,True,True,2026-06-02,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0247,2026-06-14,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0248,2026-08-04,True,True,2026-08-04,True,91.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0249,2026-07-15,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0250,2026-07-11,True,True,2026-07-11,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0251,2026-07-14,False,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0252,2026-06-16,False,True,2026-06-19,True,102.0,True,23.6,Positive,False,False,False,False,Early commercial,Other,Prospect Replied
+P0253,2026-06-29,True,True,2026-07-04,True,80.0,True,8.4,Neutral,True,False,False,False,Unknown,Marketing / Sales Lead,Meeting Booked
+P0254,2026-09-28,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0255,2026-05-28,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0256,2026-08-11,False,False,,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Invitation Sent
+P0257,2026-07-18,True,True,2026-07-23,False,,False,,,False,False,False,False,Early commercial,,Connected
+P0258,2026-05-12,False,True,2026-05-21,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0259,2026-08-04,False,False,,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Invitation Sent
+P0260,2026-09-04,True,True,2026-09-09,True,85.0,True,30.6,Neutral,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0261,2026-09-19,False,True,2026-09-26,True,26.0,True,42.0,Positive,True,True,False,False,Unknown,Other,Attended Meeting
+P0262,2026-07-27,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Invitation Sent
+P0263,2026-08-16,False,False,,False,,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,Invitation Sent
+P0264,2026-09-02,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0265,2026-09-02,True,True,2026-09-03,True,66.0,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,First Message Sent
+P0266,2026-09-03,False,True,2026-09-07,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0267,2026-09-10,False,True,2026-09-11,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0268,2026-07-14,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,Invitation Sent
+P0269,2026-09-20,False,True,2026-10-04,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0270,2026-09-04,True,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0271,2026-08-19,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0272,2026-06-13,True,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0273,2026-07-21,True,True,2026-07-22,True,64.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0274,2026-09-10,True,True,2026-09-11,True,95.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0275,2026-08-27,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Invitation Sent
+P0276,2026-07-17,True,True,2026-07-21,True,43.0,True,102.8,Positive,True,True,False,False,Unknown,Marketing / Sales Lead,Attended Meeting
+P0277,2026-09-04,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0278,2026-08-09,True,True,2026-08-11,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0279,2026-07-25,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0280,2026-05-08,True,True,2026-05-10,True,41.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0281,2026-07-08,False,True,2026-07-08,True,54.0,True,108.7,Neutral,True,True,False,False,Pre-commercial,Operations / Finance,Attended Meeting
+P0282,2026-07-29,True,True,2026-07-30,True,57.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0283,2026-05-15,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0284,2026-08-29,False,True,2026-09-08,True,91.0,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,First Message Sent
+P0285,2026-07-12,False,True,2026-07-22,True,80.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0286,2026-07-03,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0287,2026-09-25,True,True,2026-09-25,False,,False,,,False,False,False,False,Unknown,,Connected
+P0288,2026-09-19,True,True,2026-09-22,True,82.0,False,,,False,False,False,False,Pre-commercial,,First Message Sent
+P0289,2026-03-29,False,True,2026-03-30,True,67.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0290,2026-09-26,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0291,2026-09-17,True,True,2026-09-17,True,108.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0292,2026-07-12,True,True,2026-07-13,True,23.0,True,114.3,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0293,2026-07-22,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Invitation Sent
+P0294,2026-05-10,False,True,2026-05-11,True,78.0,True,3.3,Positive,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0295,2026-06-01,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0296,2026-05-22,False,True,2026-05-26,True,41.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0297,2026-08-28,False,True,2026-09-07,True,49.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0298,2026-07-18,False,True,2026-07-28,True,52.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0299,2026-08-24,False,True,2026-08-26,True,88.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0300,2026-08-26,True,True,2026-08-26,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0301,2026-09-13,True,True,2026-09-14,False,,False,,,False,False,False,False,Early commercial,Other,Connected
+P0302,2026-02-20,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0303,2026-07-27,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0304,2026-09-02,True,True,2026-09-04,True,41.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0305,2026-09-17,True,True,2026-09-18,True,96.0,True,83.9,Neutral,False,False,False,False,Established organization,Other,Prospect Replied
+P0306,2026-09-03,True,True,2026-09-04,True,78.0,True,0.1,Negative,False,False,False,False,Established organization,Other,Prospect Replied
+P0307,2026-06-02,False,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0308,2026-07-26,True,True,2026-07-29,True,75.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0309,2026-09-26,False,True,2026-10-04,True,69.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0310,2026-03-11,False,True,2026-03-14,True,48.0,True,29.6,Neutral,False,False,False,False,Pre-commercial,Other,Prospect Replied
+P0311,2026-08-31,True,True,2026-09-01,True,80.0,True,22.0,Neutral,False,False,False,False,Commercial / revenue generating,Operations / Finance,Prospect Replied
+P0312,2026-08-20,True,True,2026-08-20,True,66.0,True,31.7,Positive,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0313,2026-08-21,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0314,2026-06-20,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0315,2026-06-07,True,True,2026-06-07,True,61.0,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,First Message Sent
+P0316,2026-08-06,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0317,2026-09-04,True,True,2026-09-10,True,68.0,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,First Message Sent
+P0318,2026-03-09,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0319,2026-08-05,True,True,2026-08-08,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0320,2026-09-01,False,True,2026-09-09,True,52.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0321,2026-03-09,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0322,2026-08-29,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0323,2026-03-15,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0324,2026-02-14,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0325,2026-06-03,True,True,2026-06-03,False,,False,,,False,False,False,False,Established organization,Other,Connected
+P0326,2026-05-15,True,True,2026-05-30,True,83.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0327,2026-06-11,True,True,2026-06-14,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0328,2026-09-19,True,True,2026-09-19,True,68.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0329,2026-09-25,False,True,2026-09-27,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0330,2026-09-17,True,False,,False,,False,,,False,False,False,False,Pre-commercial,,Invitation Sent
+P0331,2026-05-09,True,True,2026-06-03,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Connected
+P0332,2026-08-22,False,True,2026-08-30,False,,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,Connected
+P0333,2026-08-30,False,True,2026-09-02,True,35.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0334,2026-09-19,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0335,2026-06-25,True,True,2026-06-28,True,53.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0336,2026-07-16,True,True,2026-07-17,True,120.0,True,36.4,Positive,True,True,False,False,Unknown,Head of Growth / Strategy,Attended Meeting
+P0337,2026-07-26,True,True,2026-07-28,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Connected
+P0338,2026-07-14,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0339,2026-06-05,True,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0340,2026-07-16,False,True,2026-07-22,True,38.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0341,2026-04-27,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0342,2026-05-22,False,True,2026-06-06,True,78.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0343,2026-03-11,False,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0344,2026-09-12,True,True,2026-09-20,False,,False,,,False,False,False,False,Commercial / revenue generating,Operations / Finance,Connected
+P0345,2026-04-08,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0346,2026-05-16,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0347,2026-09-18,True,True,2026-09-18,True,82.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0348,2026-08-13,False,True,2026-08-16,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Connected
+P0349,2026-07-17,True,False,,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Invitation Sent
+P0350,2026-06-13,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Invitation Sent
+P0351,2026-05-02,False,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0352,2026-08-09,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0353,2026-09-18,True,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0354,2026-07-19,True,True,2026-07-22,True,29.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0355,2026-09-18,True,False,,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Invitation Sent
+P0356,2026-09-15,True,True,2026-09-24,True,61.0,True,36.8,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0357,2026-09-14,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0358,2026-04-07,False,True,2026-04-07,True,41.0,True,45.6,Positive,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0359,2026-08-05,False,True,2026-08-11,True,102.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0360,2026-05-11,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0361,2026-07-12,True,True,2026-07-13,True,102.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0362,2026-09-14,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0363,2026-09-22,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0364,2026-05-23,False,True,2026-05-30,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0365,2026-08-07,False,True,2026-08-18,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Connected
+P0366,2026-06-20,True,True,2026-06-21,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0367,2026-06-22,True,True,2026-06-23,True,44.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0368,2026-08-05,True,True,2026-08-06,False,,False,,,False,False,False,False,Commercial / revenue generating,Operations / Finance,Connected
+P0369,2026-08-13,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0370,2026-06-29,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0371,2026-09-04,False,True,2026-09-06,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0372,2026-09-01,True,True,2026-09-03,True,62.0,True,94.8,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0373,2026-02-12,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Invitation Sent
+P0374,2026-06-14,False,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0375,2026-07-09,True,True,2026-07-09,True,64.0,False,,,False,False,False,False,Established organization,Founder / CEO,First Message Sent
+P0376,2026-09-14,True,True,2026-09-22,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0377,2026-08-12,True,True,2026-08-14,True,125.0,True,114.6,Neutral,False,False,False,False,Established organization,Founder / CEO,Prospect Replied
+P0378,2026-09-28,False,True,2026-10-07,True,61.0,True,40.5,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0379,2026-06-27,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Invitation Sent
+P0380,2026-08-11,False,True,2026-10-01,True,63.0,True,13.6,Neutral,False,False,False,False,Commercial / revenue generating,Founder / CEO,Prospect Replied
+P0381,2026-07-11,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0382,2026-05-29,False,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0383,2026-04-08,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0384,2026-07-05,False,True,2026-07-07,True,78.0,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,First Message Sent
+P0385,2026-07-24,False,True,2026-07-28,True,92.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0386,2026-08-31,False,True,2026-09-01,True,91.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0387,2026-08-24,False,True,2026-08-25,False,,False,,,False,False,False,False,Early commercial,Operations / Finance,Connected
+P0388,2026-04-30,False,True,2026-04-30,True,78.0,True,149.7,Positive,False,False,False,False,Early commercial,Other,Prospect Replied
+P0389,2026-07-12,False,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0390,2026-05-27,False,True,2026-06-17,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0391,2026-02-24,False,True,2026-03-27,True,120.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0392,2026-08-16,True,True,2026-08-18,True,60.0,True,80.1,Positive,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0393,2026-06-23,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,Invitation Sent
+P0394,2026-06-14,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0395,2026-07-23,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Invitation Sent
+P0396,2026-08-30,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0397,2026-09-03,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0398,2026-08-19,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0399,2026-08-07,False,True,2026-08-10,True,77.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0400,2026-06-15,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,Invitation Sent
+P0401,2026-07-08,False,False,,False,,False,,,False,False,False,False,Established organization,Other,Invitation Sent
+P0402,2026-09-29,False,True,2026-09-30,True,114.0,False,,,False,False,False,False,Unknown,,First Message Sent
+P0403,2026-09-18,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0404,2026-07-18,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0405,2026-05-10,True,True,2026-05-23,True,81.0,True,105.9,Positive,True,True,True,False,Unknown,Marketing / Sales Lead,Proposal Sent
+P0406,2026-09-28,False,True,2026-10-21,True,83.0,True,37.7,Neutral,False,False,False,False,Pre-commercial,Operations / Finance,Prospect Replied
+P0407,2026-06-04,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0408,2026-08-18,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0409,2026-08-21,False,True,2026-08-25,False,,False,,,False,False,False,False,Pre-commercial,,Connected
+P0410,2026-07-03,True,True,2026-07-07,True,93.0,True,78.2,Positive,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0411,2026-09-08,True,True,2026-09-11,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Connected
+P0412,2026-08-15,True,True,2026-08-17,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0413,2026-08-09,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Operations / Finance,Invitation Sent
+P0414,2026-08-12,True,True,2026-08-21,True,94.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0415,2026-09-11,True,True,2026-09-14,False,,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,Connected
+P0416,2026-07-05,False,True,2026-07-16,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Connected
+P0417,2026-08-07,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0418,2026-08-20,False,True,2026-08-21,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Connected
+P0419,2026-08-19,True,False,,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Invitation Sent
+P0420,2026-04-24,True,True,2026-04-25,True,72.0,True,29.8,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0421,2026-08-25,True,True,2026-08-26,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Connected
+P0422,2026-02-08,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0423,2026-08-12,True,True,2026-08-19,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0424,2026-04-16,False,False,,False,,False,,,False,False,False,False,Established organization,Other,Invitation Sent
+P0425,2026-08-25,True,True,2026-08-31,True,37.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0426,2026-09-05,True,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0427,2026-08-30,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0428,2026-07-09,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0429,2026-09-20,False,True,2026-09-23,True,63.0,True,89.8,Neutral,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0430,2026-08-25,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Invitation Sent
+P0431,2026-05-19,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0432,2026-07-30,True,True,2026-07-31,False,,False,,,False,False,False,False,Commercial / revenue generating,Operations / Finance,Connected
+P0433,2026-06-23,True,True,2026-07-03,True,87.0,True,10.9,Neutral,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0434,2026-08-09,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0435,2026-05-06,True,True,2026-05-07,True,69.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0436,2026-09-02,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0437,2026-06-28,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0438,2026-04-24,False,True,2026-05-24,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0439,2026-07-15,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0440,2026-08-21,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Operations / Finance,Invitation Sent
+P0441,2026-05-24,False,True,2026-06-02,True,18.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0442,2026-09-09,False,False,,False,,False,,,False,False,False,False,Pre-commercial,,Invitation Sent
+P0443,2026-09-26,False,True,2026-09-30,True,60.0,True,40.1,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0444,2026-08-21,False,True,2026-09-07,True,52.0,True,18.7,Positive,False,False,False,False,Pre-commercial,Other,Prospect Replied
+P0445,2026-08-06,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0446,2026-08-15,True,True,2026-08-19,False,,False,,,False,False,False,False,Pre-commercial,Other,Connected
+P0447,2026-08-26,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0448,2026-05-01,True,True,2026-05-02,True,90.0,True,2.8,Positive,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0449,2026-04-28,False,False,,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Invitation Sent
+P0450,2026-05-22,False,True,2026-05-24,True,64.0,True,34.7,Neutral,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0451,2026-06-08,True,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0452,2026-07-14,False,False,,False,,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,Invitation Sent
+P0453,2026-07-18,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0454,2026-08-04,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0455,2026-09-02,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0456,2026-09-21,False,False,,False,,False,,,False,False,False,False,Established organization,Head of Growth / Strategy,Invitation Sent
+P0457,2026-07-25,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0458,2026-08-04,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Invitation Sent
+P0459,2026-09-07,True,False,,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Invitation Sent
+P0460,2026-09-23,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0461,2026-04-19,True,True,2026-04-20,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Connected
+P0462,2026-06-29,True,True,2026-07-01,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Connected
+P0463,2026-08-28,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0464,2026-09-21,True,True,2026-09-24,True,66.0,True,13.7,Neutral,False,False,False,False,Commercial / revenue generating,Founder / CEO,Prospect Replied
+P0465,2026-09-27,True,True,2026-09-28,True,69.0,True,96.3,Positive,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Prospect Replied
+P0466,2026-08-23,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0467,2026-07-26,False,True,2026-07-30,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0468,2026-09-08,False,True,2026-09-15,True,75.0,True,35.9,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0469,2026-05-30,False,True,2026-05-31,True,72.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0470,2026-09-15,True,True,2026-09-16,True,76.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0471,2026-08-26,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0472,2026-06-04,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0473,2026-07-16,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0474,2026-02-02,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Invitation Sent
+P0475,2026-04-02,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0476,2026-09-18,True,True,2026-09-19,True,89.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0477,2026-08-30,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0478,2026-06-23,False,True,2026-07-20,True,80.0,True,38.8,Neutral,False,False,False,False,Early commercial,Founder / CEO,Prospect Replied
+P0479,2026-08-07,False,True,2026-08-11,True,77.0,True,174.9,Positive,False,False,False,False,Pre-commercial,Other,Prospect Replied
+P0480,2026-09-28,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0481,2026-07-19,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0482,2026-08-27,True,True,2026-08-28,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0483,2026-08-31,True,False,,False,,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,Invitation Sent
+P0484,2026-07-22,True,True,2026-07-24,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Connected
+P0485,2026-07-21,True,True,2026-08-01,True,44.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0486,2026-08-14,True,True,2026-08-24,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0487,2026-08-28,True,True,2026-08-31,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Connected
+P0488,2026-08-05,True,True,2026-08-05,True,65.0,True,61.3,Neutral,False,False,False,False,Early commercial,Founder / CEO,Prospect Replied
+P0489,2026-07-10,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Invitation Sent
+P0490,2026-07-25,False,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0491,2026-08-27,False,True,2026-09-11,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0492,2026-04-30,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Other,Invitation Sent
+P0493,2026-08-04,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0494,2026-04-13,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0495,2026-06-20,False,True,2026-06-21,True,75.0,True,63.3,Positive,True,True,False,False,Unknown,Other,Attended Meeting
+P0496,2026-09-20,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0497,2026-05-25,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0498,2026-07-20,True,True,2026-07-25,False,,False,,,False,False,False,False,Early commercial,Operations / Finance,Connected
+P0499,2026-06-07,False,True,2026-06-08,False,,False,,,False,False,False,False,Established organization,Other,Connected
+P0500,2026-07-05,False,True,2026-07-06,True,53.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0501,2026-07-02,False,True,2026-07-07,True,57.0,False,,,False,False,False,False,Early commercial,Founder / CEO,First Message Sent
+P0502,2026-08-04,False,False,,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Invitation Sent
+P0503,2026-07-02,True,True,2026-07-05,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Connected
+P0504,2026-07-04,False,True,2026-07-24,True,77.0,False,,,False,False,False,False,Pre-commercial,Founder / CEO,First Message Sent
+P0505,2026-08-28,True,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0506,2026-09-16,True,True,2026-09-18,True,74.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0507,2026-06-06,False,True,2026-06-15,True,69.0,True,152.3,Neutral,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0508,2026-08-15,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0509,2026-05-11,False,True,2026-05-13,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Connected
+P0510,2026-05-27,True,True,2026-05-28,False,,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,Connected
+P0511,2026-08-25,False,True,2026-09-09,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0512,2026-04-24,False,True,2026-04-27,True,70.0,True,10.9,Positive,True,False,False,False,Unknown,Marketing / Sales Lead,Meeting Booked
+P0513,2026-09-28,True,True,2026-09-29,True,75.0,True,30.4,Positive,True,True,False,False,Unknown,Founder / CEO,Attended Meeting
+P0514,2026-09-16,True,True,2026-09-17,True,81.0,True,16.0,Positive,False,False,False,False,Early commercial,,Prospect Replied
+P0515,2026-08-24,False,True,2026-09-11,True,77.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0516,2026-06-25,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Invitation Sent
+P0517,2026-07-27,False,False,,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Invitation Sent
+P0518,2026-08-08,False,True,2026-09-01,True,86.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0519,2026-07-21,True,True,2026-07-21,True,73.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0520,2026-09-16,True,True,2026-09-20,True,90.0,True,10.3,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0521,2026-06-25,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0522,2026-08-07,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0523,2026-07-07,True,True,2026-07-07,True,85.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0524,2026-07-01,True,True,2026-07-03,True,77.0,True,6.5,Negative,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0525,2026-08-24,False,True,2026-08-28,True,54.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0526,2026-08-18,True,False,,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Invitation Sent
+P0527,2026-06-15,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0528,2026-08-10,True,True,2026-08-14,True,69.0,True,4.1,Positive,False,False,False,False,Pre-commercial,Founder / CEO,Prospect Replied
+P0529,2026-09-20,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0530,2026-07-17,True,True,2026-07-21,True,77.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0531,2026-09-03,True,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0532,2026-07-18,True,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0533,2026-09-02,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0534,2026-08-03,True,True,2026-08-03,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Connected
+P0535,2026-08-21,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0536,2026-06-30,True,True,2026-07-06,True,74.0,True,78.8,Positive,True,True,False,False,Unknown,Head of Growth / Strategy,Attended Meeting
+P0537,2026-07-13,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0538,2026-09-07,True,True,2026-09-13,True,82.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0539,2026-08-12,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0540,2026-06-10,False,True,2026-06-19,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0541,2026-08-03,True,True,2026-08-14,True,49.0,True,85.3,Neutral,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0542,2026-07-05,True,True,2026-07-08,False,,False,,,False,False,False,False,Pre-commercial,Other,Connected
+P0543,2026-09-05,True,True,2026-09-06,True,92.0,False,,,False,False,False,False,Pre-commercial,Other,First Message Sent
+P0544,2026-07-08,True,True,2026-07-08,True,84.0,True,40.3,Positive,True,True,True,False,Unknown,Founder / CEO,Proposal Sent
+P0545,2026-09-16,False,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0546,2026-08-28,True,True,2026-09-01,True,55.0,True,49.7,Positive,True,True,False,False,Unknown,Founder / CEO,Attended Meeting
+P0547,2026-07-27,True,True,2026-08-05,True,86.0,True,37.5,Positive,False,False,False,False,Commercial / revenue generating,Founder / CEO,Prospect Replied
+P0548,2026-06-06,False,True,2026-06-08,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0549,2026-08-22,True,True,2026-08-26,True,53.0,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,First Message Sent
+P0550,2026-08-10,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0551,2026-09-05,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0552,2026-09-24,False,True,2026-09-26,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Connected
+P0553,2026-09-24,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0554,2026-09-09,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0555,2026-06-29,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Other,Invitation Sent
+P0556,2026-06-15,True,True,2026-06-16,True,56.0,True,18.3,Positive,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0557,2026-03-26,False,True,2026-04-04,True,114.0,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,First Message Sent
+P0558,2026-07-13,False,False,,False,,False,,,False,False,False,False,Established organization,Operations / Finance,Invitation Sent
+P0559,2026-04-11,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0560,2026-08-08,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0561,2026-07-16,True,True,2026-07-19,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0562,2026-07-12,False,True,2026-07-31,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Connected
+P0563,2026-07-08,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0564,2026-08-02,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0565,2026-07-08,False,True,2026-07-11,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Connected
+P0566,2026-09-17,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0567,2026-06-21,True,True,2026-06-22,True,71.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0568,2026-07-22,True,True,2026-07-29,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0569,2026-06-18,True,True,2026-06-18,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0570,2026-08-22,True,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0571,2026-08-25,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0572,2026-09-29,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0573,2026-04-03,False,True,2026-04-13,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Connected
+P0574,2026-06-09,False,True,2026-06-15,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Connected
+P0575,2026-03-14,False,True,2026-03-30,True,71.0,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,First Message Sent
+P0576,2026-06-21,False,True,2026-06-26,True,92.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0577,2026-03-14,False,True,2026-03-23,True,45.0,False,,,False,False,False,False,Pre-commercial,Operations / Finance,First Message Sent
+P0578,2026-05-07,False,True,2026-05-20,True,113.0,True,51.4,Negative,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Prospect Replied
+P0579,2026-08-15,True,True,2026-08-16,True,69.0,True,38.5,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0580,2026-06-02,False,True,2026-06-08,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0581,2026-09-03,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0582,2026-08-08,True,True,2026-08-16,True,93.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0583,2026-08-30,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0584,2026-08-12,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0585,2026-08-08,True,True,2026-08-16,True,58.0,True,7.5,Positive,True,True,True,False,Early commercial,Marketing / Sales Lead,Proposal Sent
+P0586,2026-09-20,True,True,2026-09-21,True,65.0,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,First Message Sent
+P0587,2026-09-25,True,True,2026-10-01,True,78.0,True,18.4,Negative,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0588,2026-09-28,True,True,2026-10-18,True,73.0,False,,,False,False,False,False,Pre-commercial,Other,First Message Sent
+P0589,2026-07-24,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0590,2026-08-18,True,True,2026-08-23,True,56.0,False,,,False,False,False,False,Early commercial,Other,First Message Sent
+P0591,2026-06-28,True,True,2026-06-28,True,55.0,True,63.8,Positive,True,True,False,False,Unknown,Operations / Finance,Attended Meeting
+P0592,2026-06-09,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0593,2026-06-13,True,True,2026-06-14,True,79.0,True,116.0,Positive,True,True,False,False,Unknown,Marketing / Sales Lead,Attended Meeting
+P0594,2026-03-19,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0595,2026-05-26,True,True,2026-05-27,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0596,2026-02-28,False,True,2026-03-19,True,70.0,True,25.7,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0597,2026-08-01,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0598,2026-08-08,False,True,2026-08-11,True,67.0,True,31.0,Positive,True,True,True,False,Unknown,Founder / CEO,Proposal Sent
+P0599,2026-09-05,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0600,2026-08-17,False,True,2026-09-20,True,66.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0601,2026-05-05,False,True,2026-05-07,True,62.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0602,2026-06-03,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0603,2026-06-09,False,True,2026-06-23,True,59.0,True,2.1,Neutral,True,False,False,False,Unknown,Operations / Finance,Meeting Booked
+P0604,2026-05-21,True,True,2026-05-22,True,73.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0605,2026-08-14,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0606,2026-08-27,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0607,2026-06-06,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0608,2026-06-24,False,True,2026-07-02,True,38.0,True,10.6,Neutral,False,False,False,False,Unknown,Other,Prospect Replied
+P0609,2026-05-11,False,True,2026-05-22,True,66.0,False,,,False,False,False,False,Early commercial,Founder / CEO,First Message Sent
+P0610,2026-08-25,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0611,2026-07-20,True,True,2026-07-23,False,,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,Connected
+P0612,2026-08-18,True,True,2026-08-19,False,,False,,,False,False,False,False,Established organization,Operations / Finance,Connected
+P0613,2026-07-15,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0614,2026-08-26,False,True,2026-09-05,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0615,2026-06-08,True,True,2026-06-11,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Connected
+P0616,2026-07-01,False,True,2026-07-03,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0617,2026-07-27,True,True,2026-08-11,True,90.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0618,2026-06-25,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0619,2026-07-31,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,Invitation Sent
+P0620,2026-08-20,True,True,2026-09-04,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Connected
+P0621,2026-04-20,False,True,2026-05-03,True,87.0,True,6.9,Neutral,False,False,False,False,Unknown,Other,Prospect Replied
+P0622,2026-05-31,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0623,2026-08-14,False,True,2026-08-18,True,91.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0624,2026-09-02,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0625,2026-04-12,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0626,2026-07-02,False,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0627,2026-04-05,False,True,2026-04-06,True,64.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0628,2026-08-15,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0629,2026-05-18,True,True,2026-05-22,True,52.0,False,,,False,False,False,False,Unknown,,First Message Sent
+P0630,2026-06-13,True,False,,False,,False,,,False,False,False,False,Established organization,Other,Invitation Sent
+P0631,2026-05-08,True,True,2026-05-11,False,,False,,,False,False,False,False,Early commercial,Other,Connected
+P0632,2026-05-27,True,True,2026-05-29,True,59.0,True,0.1,Neutral,False,False,False,False,Commercial / revenue generating,Founder / CEO,Prospect Replied
+P0633,2026-07-11,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0634,2026-07-15,True,True,2026-07-24,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0635,2026-04-10,False,True,2026-04-14,True,92.0,False,,,False,False,False,False,Established organization,Other,First Message Sent
+P0636,2026-08-06,True,True,2026-08-10,True,51.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0637,2026-06-22,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0638,2026-05-10,True,True,2026-05-10,True,73.0,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,First Message Sent
+P0639,2026-09-11,True,True,2026-09-15,True,75.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0640,2026-06-15,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0641,2026-08-20,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Invitation Sent
+P0642,2026-07-08,True,True,2026-07-11,True,91.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0643,2026-04-17,False,True,2026-04-19,True,90.0,True,39.6,Positive,True,True,True,True,Unknown,Other,Deal Won
+P0644,2026-08-21,True,True,2026-08-21,True,72.0,True,15.4,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0645,2026-06-09,True,True,2026-06-10,True,75.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0646,2026-06-22,True,True,2026-06-24,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0647,2026-05-09,True,True,2026-05-30,True,68.0,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,First Message Sent
+P0648,2026-09-08,True,True,2026-09-11,True,98.0,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,First Message Sent
+P0649,2026-05-28,False,True,2026-06-01,True,92.0,True,67.7,Positive,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0650,2026-08-20,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Invitation Sent
+P0651,2026-09-06,True,True,2026-09-06,True,101.0,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,First Message Sent
+P0652,2026-08-18,True,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0653,2026-09-21,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0654,2026-08-29,True,True,2026-09-03,True,107.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0655,2026-09-05,True,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0656,2026-05-22,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0657,2026-08-22,True,True,2026-08-23,True,69.0,False,,,False,False,False,False,Pre-commercial,Founder / CEO,First Message Sent
+P0658,2026-08-10,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0659,2026-07-14,False,True,2026-08-08,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0660,2026-08-18,False,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0661,2026-06-26,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0662,2026-09-07,True,True,2026-09-09,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Connected
+P0663,2026-05-25,True,True,2026-05-28,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0664,2026-09-06,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0665,2026-04-11,True,True,2026-04-11,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0666,2026-07-07,True,True,2026-07-08,True,95.0,True,146.3,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0667,2026-07-31,True,True,2026-08-01,True,113.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0668,2026-07-18,True,True,2026-07-20,True,109.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0669,2026-08-14,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0670,2026-06-26,True,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0671,2026-03-26,False,True,2026-04-11,True,69.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0672,2026-03-20,False,True,2026-04-01,True,78.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0673,2026-09-07,False,True,2026-09-23,True,62.0,True,41.0,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0674,2026-09-21,True,True,2026-09-21,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Connected
+P0675,2026-05-01,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0676,2026-08-27,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0677,2026-07-15,False,True,2026-07-24,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0678,2026-09-15,True,True,2026-09-15,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Connected
+P0679,2026-06-25,True,True,2026-06-28,True,65.0,True,1.7,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0680,2026-03-31,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0681,2026-04-06,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0682,2026-07-22,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0683,2026-03-28,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,Invitation Sent
+P0684,2026-09-03,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0685,2026-05-07,False,True,2026-05-21,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Connected
+P0686,2026-08-03,False,True,2026-08-09,True,41.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0687,2026-07-20,True,True,2026-07-25,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0688,2026-06-02,False,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0689,2026-08-22,True,True,2026-08-24,True,64.0,False,,,False,False,False,False,Pre-commercial,Head of Growth / Strategy,First Message Sent
+P0690,2026-09-17,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0691,2026-09-27,True,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0692,2026-06-28,True,True,2026-07-02,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0693,2026-08-10,True,False,,False,,False,,,False,False,False,False,Early commercial,Other,Invitation Sent
+P0694,2026-07-11,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Operations / Finance,Invitation Sent
+P0695,2026-09-13,False,True,2026-09-16,True,104.0,True,20.7,Negative,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0696,2026-04-22,False,True,2026-04-26,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0697,2026-08-12,False,True,2026-08-24,False,,False,,,False,False,False,False,Pre-commercial,Other,Connected
+P0698,2026-06-28,False,True,2026-06-29,True,78.0,True,4.7,Neutral,True,True,False,False,Unknown,Other,Attended Meeting
+P0699,2026-07-31,True,False,,False,,False,,,False,False,False,False,Early commercial,Operations / Finance,Invitation Sent
+P0700,2026-07-24,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0701,2026-07-30,True,True,2026-07-31,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Connected
+P0702,2026-06-20,True,True,2026-06-23,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0703,2026-05-20,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0704,2026-09-07,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Invitation Sent
+P0705,2026-09-20,True,True,2026-09-21,True,51.0,True,2.1,Neutral,False,False,False,False,Unknown,Other,Prospect Replied
+P0706,2026-08-09,True,False,,False,,False,,,False,False,False,False,Early commercial,Head of Growth / Strategy,Invitation Sent
+P0707,2026-09-25,True,True,2026-09-30,True,128.0,True,10.3,Positive,False,False,False,False,Established organization,Other,Prospect Replied
+P0708,2026-05-20,False,True,2026-06-04,True,20.0,True,44.8,Neutral,False,False,False,False,Early commercial,Other,Prospect Replied
+P0709,2026-06-26,True,True,2026-07-01,False,,False,,,False,False,False,False,Commercial / revenue generating,Other,Connected
+P0710,2026-08-11,False,True,2026-08-30,True,75.0,True,85.2,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0711,2026-08-17,True,False,,False,,False,,,False,False,False,False,Early commercial,Marketing / Sales Lead,Invitation Sent
+P0712,2026-09-03,False,True,2026-09-17,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Connected
+P0713,2026-06-06,True,True,2026-06-07,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Connected
+P0714,2026-09-23,False,True,2026-09-27,True,65.0,True,11.7,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0715,2026-07-08,False,True,2026-08-02,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Connected
+P0716,2026-07-01,True,True,2026-07-01,True,60.0,True,77.9,Positive,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0717,2026-09-29,True,True,2026-10-07,True,110.0,True,102.9,Positive,False,False,False,False,Pre-commercial,Founder / CEO,Prospect Replied
+P0718,2026-07-01,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Other,Invitation Sent
+P0719,2026-08-10,True,True,2026-08-12,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0720,2026-05-16,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0721,2026-08-19,False,True,2026-08-28,True,89.0,True,3.3,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0722,2026-07-04,False,False,,False,,False,,,False,False,False,False,Early commercial,Founder / CEO,Invitation Sent
+P0723,2026-09-15,True,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Invitation Sent
+P0724,2026-09-02,True,True,2026-09-05,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0725,2026-07-14,False,True,2026-08-12,True,55.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0726,2026-07-25,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0727,2026-06-18,True,True,2026-06-27,True,55.0,False,,,False,False,False,False,Commercial / revenue generating,Founder / CEO,First Message Sent
+P0728,2026-09-17,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Invitation Sent
+P0729,2026-08-04,True,True,2026-08-04,True,51.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0730,2026-06-09,False,True,2026-06-15,True,90.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0731,2026-08-22,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Invitation Sent
+P0732,2026-09-03,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0733,2026-07-13,True,True,2026-07-21,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0734,2026-09-16,True,False,,False,,False,,,False,False,False,False,Established organization,Founder / CEO,Invitation Sent
+P0735,2026-06-27,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0736,2026-06-24,False,True,2026-06-30,True,71.0,True,126.8,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0737,2026-09-20,True,True,2026-09-20,True,48.0,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,First Message Sent
+P0738,2026-09-13,False,True,2026-10-24,True,69.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0739,2026-08-31,False,False,,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Invitation Sent
+P0740,2026-07-23,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Founder / CEO,Invitation Sent
+P0741,2026-07-11,True,True,2026-07-11,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0742,2026-05-11,False,True,2026-05-15,True,70.0,False,,,False,False,False,False,Established organization,Marketing / Sales Lead,First Message Sent
+P0743,2026-09-15,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0744,2026-07-15,True,True,2026-07-17,True,105.0,True,98.2,Neutral,False,False,False,False,Unknown,Other,Prospect Replied
+P0745,2026-07-27,True,True,2026-07-28,True,67.0,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,First Message Sent
+P0746,2026-08-14,True,True,2026-08-15,True,51.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0747,2026-08-01,False,True,2026-08-09,True,82.0,True,121.1,Positive,False,False,False,False,Unknown,Operations / Finance,Prospect Replied
+P0748,2026-08-03,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0749,2026-06-06,True,True,2026-06-06,True,66.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0750,2026-06-29,False,True,2026-06-29,True,58.0,True,10.3,Positive,False,False,False,False,Unknown,Other,Prospect Replied
+P0751,2026-07-17,True,True,2026-07-17,True,56.0,True,0.3,Positive,True,True,False,False,Commercial / revenue generating,Other,Attended Meeting
+P0752,2026-07-07,True,True,2026-07-10,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0753,2026-08-02,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0754,2026-09-09,True,True,2026-09-11,True,92.0,True,95.4,Neutral,False,False,False,False,Early commercial,Head of Growth / Strategy,Prospect Replied
+P0755,2026-06-26,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0756,2026-09-21,False,False,,False,,False,,,False,False,False,False,Established organization,Other,Invitation Sent
+P0757,2026-09-19,True,True,2026-09-20,True,65.0,True,10.4,Positive,False,False,False,False,Commercial / revenue generating,Founder / CEO,Prospect Replied
+P0758,2026-05-30,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Invitation Sent
+P0759,2026-04-30,True,True,2026-05-08,False,,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Connected
+P0760,2026-08-20,True,False,,False,,False,,,False,False,False,False,Established organization,Other,Invitation Sent
+P0761,2026-07-29,True,True,2026-08-09,True,32.0,False,,,False,False,False,False,Unknown,Other,First Message Sent
+P0762,2026-09-01,False,True,2026-09-11,True,67.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0763,2026-08-19,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Invitation Sent
+P0764,2026-09-04,True,True,2026-09-06,True,61.0,False,,,False,False,False,False,Pre-commercial,Other,First Message Sent
+P0765,2026-07-25,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0766,2026-08-21,True,True,2026-08-21,True,79.0,True,66.0,Positive,False,False,False,False,Early commercial,Founder / CEO,Prospect Replied
+P0767,2026-05-28,False,True,2026-06-13,True,65.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0768,2026-07-17,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0769,2026-07-22,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0770,2026-08-11,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0771,2026-04-16,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0772,2026-05-20,False,True,2026-05-28,True,59.0,True,16.0,Neutral,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0773,2026-07-17,False,True,2026-08-22,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Connected
+P0774,2026-07-12,True,False,,False,,False,,,False,False,False,False,Pre-commercial,Operations / Finance,Invitation Sent
+P0775,2026-07-04,False,False,,False,,False,,,False,False,False,False,Commercial / revenue generating,Head of Growth / Strategy,Invitation Sent
+P0776,2026-07-17,True,True,2026-07-17,True,63.0,True,14.8,Neutral,False,False,False,False,Established organization,Operations / Finance,Prospect Replied
+P0777,2026-06-02,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0778,2026-07-30,False,True,2026-08-09,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Connected
+P0779,2026-09-07,False,False,,False,,False,,,False,False,False,False,Pre-commercial,Other,Invitation Sent
+P0780,2026-08-13,True,True,2026-08-22,False,,False,,,False,False,False,False,Pre-commercial,Marketing / Sales Lead,Connected
+P0781,2026-04-30,False,True,2026-05-01,True,69.0,True,5.9,Neutral,False,False,False,False,Unknown,Founder / CEO,Prospect Replied
+P0782,2026-09-23,False,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0783,2026-09-21,False,True,2026-09-29,True,65.0,True,120.1,Neutral,False,False,False,False,Unknown,Marketing / Sales Lead,Prospect Replied
+P0784,2026-09-12,True,False,,False,,False,,,False,False,False,False,Unknown,Founder / CEO,Invitation Sent
+P0785,2026-09-04,False,True,2026-09-28,False,,False,,,False,False,False,False,Pre-commercial,Other,Connected
+P0786,2026-08-28,True,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0787,2026-05-13,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0788,2026-09-02,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0789,2026-08-29,True,False,,False,,False,,,False,False,False,False,Unknown,,Invitation Sent
+P0790,2026-09-09,True,True,2026-09-14,False,,False,,,False,False,False,False,Unknown,Head of Growth / Strategy,Connected
+P0791,2026-06-14,False,True,2026-06-23,True,84.0,False,,,False,False,False,False,Early commercial,Founder / CEO,First Message Sent
+P0792,2026-08-17,False,True,2026-09-04,True,57.0,True,8.4,Neutral,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0793,2026-06-20,False,True,2026-07-03,True,38.0,True,62.3,Neutral,False,False,False,False,Unknown,Head of Growth / Strategy,Prospect Replied
+P0794,2026-09-16,True,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0795,2026-03-16,False,False,,False,,False,,,False,False,False,False,Unknown,Other,Invitation Sent
+P0796,2026-07-26,True,True,2026-07-31,True,51.0,False,,,False,False,False,False,Unknown,Operations / Finance,First Message Sent
+P0797,2026-09-18,True,True,2026-09-18,True,76.0,True,19.0,Positive,False,False,False,False,Commercial / revenue generating,Marketing / Sales Lead,Prospect Replied
+P0798,2026-06-12,False,False,,False,,False,,,False,False,False,False,Unknown,Marketing / Sales Lead,Invitation Sent
+P0799,2026-09-20,False,False,,False,,False,,,False,False,False,False,Unknown,Operations / Finance,Invitation Sent
+P0800,2026-08-05,False,True,2026-08-07,True,75.0,True,140.8,Neutral,False,False,False,False,Early commercial,Other,Prospect Replied
+P0011,2026-06-28,True,True,2026-07-04,False,,False,,,False,False,False,False,Unknown,Other,Connected
+P0201,2026-06-06,True,True,2026-06-08,True,65.0,False,,,False,False,False,False,Unknown,Founder / CEO,First Message Sent
+P0456,2026-09-21,False,False,,False,,False,,,False,False,False,False,Established organization,Head of Growth / Strategy,Invitation Sent
