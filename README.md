@@ -10,7 +10,6 @@ A growth-stage consulting client Growth Partner AI runs business development thr
 Our Fanshawe College Data Analytics capstone team (Riipen project) consolidated those sources into one prospect-level dataset and built a Power BI dashboard and written recommendations to answer: *which prospects book and attend a meeting, and which outreach, timing and company signals are associated with progress at each funnel stage?*
 
 ## My Role
-> ✏️ **Edit this section with your own contributions.** Example wording (replace with what you actually did):
 - Audited data quality across five LinkedIn/meeting exports (missing values, duplicates, invalid formats, outliers)
 - Cleaned and standardized profile URLs and company names to join datasets
 - Built parts of the Power BI model, DAX measures and dashboard pages
