@@ -2,7 +2,7 @@
 
 > **Private repository** for academic submission and employer review. All data here is **synthetic**. No real client records are included.
 
-![Dashboard preview](dashboard/dashboard_preview.webp)
+![Dashboard preview](dashboard/dashboard_preview_synthetic.webp)
 
 ## About the Project
 A growth-stage consulting client Growth Partner AI runs business development through LinkedIn, but invitations, connections, messages, meetings and deal outcomes lived in separate exports. Nobody could see where prospects dropped out of the sales funnel or which outreach behaviours led to meetings and deals.
